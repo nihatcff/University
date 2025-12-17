@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{232ADAEE-772C-46C9-B403-52A541623D56}|StudentORM\\StudentORM.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\studentorm\\studentorm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{232ADAEE-772C-46C9-B403-52A541623D56}|StudentORM\\StudentORM.csproj|solutionrelative:studentorm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{232ADAEE-772C-46C9-B403-52A541623D56}|StudentORM\\StudentORM.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\studentorm\\studentorm\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{232ADAEE-772C-46C9-B403-52A541623D56}|StudentORM\\StudentORM.csproj|solutionrelative:studentorm\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{232ADAEE-772C-46C9-B403-52A541623D56}|StudentORM\\StudentORM.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\studentorm\\studentorm\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{232ADAEE-772C-46C9-B403-52A541623D56}|StudentORM\\StudentORM.csproj|solutionrelative:studentorm\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217200310_GroupIdAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentORM\\Migrations\\20251217200310_GroupIdAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217200029_TablesCreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentORM\\Migrations\\20251217200029_TablesCreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{232ADAEE-772C-46C9-B403-52A541623D56}|StudentORM\\StudentORM.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\studentorm\\studentorm\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{232ADAEE-772C-46C9-B403-52A541623D56}|StudentORM\\StudentORM.csproj|solutionrelative:studentorm\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217195342_CreateStudentsTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentORM\\Migrations\\20251217195342_CreateStudentsTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251217200310_GroupIdAdded.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217200310_GroupIdAdded.cs",
+              "RelativeDocumentMoniker": "StudentORM\\Migrations\\20251217200310_GroupIdAdded.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217200310_GroupIdAdded.cs",
+              "RelativeToolTip": "StudentORM\\Migrations\\20251217200310_GroupIdAdded.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T20:03:10.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251217200029_TablesCreated.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217200029_TablesCreated.cs",
+              "RelativeDocumentMoniker": "StudentORM\\Migrations\\20251217200029_TablesCreated.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217200029_TablesCreated.cs",
+              "RelativeToolTip": "StudentORM\\Migrations\\20251217200029_TablesCreated.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T20:00:29.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "StudentORM\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Models\\Group.cs",
+              "RelativeToolTip": "StudentORM\\Models\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:58:14.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251217195342_CreateStudentsTable.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217195342_CreateStudentsTable.cs",
+              "RelativeDocumentMoniker": "StudentORM\\Migrations\\20251217195342_CreateStudentsTable.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Migrations\\20251217195342_CreateStudentsTable.cs",
+              "RelativeToolTip": "StudentORM\\Migrations\\20251217195342_CreateStudentsTable.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:53:42.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentORM\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Models\\Student.cs",
+              "RelativeToolTip": "StudentORM\\Models\\Student.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA5wA4AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:43:05.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StudentORM\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "StudentORM\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:14:47.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Program.cs",
+              "RelativeDocumentMoniker": "StudentORM\\Program.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\StudentORM\\StudentORM\\Program.cs",
+              "RelativeToolTip": "StudentORM\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:11:08.185Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
